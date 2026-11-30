@@ -1,0 +1,8 @@
+pack:
+  name: infinity-setup
+  priority: 1000
+
+repo: https://github.com/FortyTwo-Dev/iproject-ibrain-packs
+
+content:
+  rules: rules
