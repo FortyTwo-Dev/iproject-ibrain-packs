@@ -12,6 +12,7 @@ same way it does for the library packs.
 | `infinity-quiz` | The project is [infinity-quiz](https://github.com/FortyTwo-Dev/infinity-quiz) |
 | `infinity-url` | The project is `infinity-url-api` or `infinity-url-web` |
 | `infinity-setup` | The project is [infinity-setup](https://github.com/FortyTwo-Dev/infinity-setup) |
+| `infinity-auth` | The project is [infinity-auth](https://github.com/FortyTwo-Dev/infinity-auth) |
 
 New infinity-* projects add their pack here, one directory per project.
 A pack directory is named after the `pack:` name in its manifest.
