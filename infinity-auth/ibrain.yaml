@@ -1,0 +1,12 @@
+# Project layer of infinity-auth.
+#
+# Declared in the application's ibrain.yaml as a path or git source carrying
+# `layer: project`. No `priority` here: the project layer already ranks above
+# every pack, and ibrain rejects a priority on that entry.
+pack:
+  name: infinity-auth
+
+repo: https://github.com/FortyTwo-Dev/iproject-ibrain-packs
+
+content:
+  rules: rules
