@@ -33,8 +33,21 @@ keys or plaintext.
 - The recipient's public key is fetched from the directory, and the fingerprint
   is verified out of band before encapsulation.
 
+## Account and sync
+
+- An account is identified by a `username`. The server directory maps
+  `username` to the public keys, the sealed private-key block and the salt.
+- The sealed block lives on the server, encrypted under the KEK. A second
+  device downloads it, unlocks with the password and recovers the same
+  identity.
+- Authentication is challenge-response: the server issues a single-use nonce,
+  the client signs it in double signature, the server verifies both and issues
+  a session token.
+
 ## Layers
 
+- `server/`: the simulated hostile server (Bun + SQLite + HTTP). Stores public
+  keys, sealed blocks, salts and nonces; verifies the double signature.
 - `src/e2ee/e2ee-core.ts`: the crypto core, isomorphic (browser + Node). No
   framework, network or storage dependency. Owns identities, KEK derivation,
   signatures, envelopes, X-Wing encapsulation and collections.

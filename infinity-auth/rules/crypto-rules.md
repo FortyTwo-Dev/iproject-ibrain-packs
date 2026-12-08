@@ -41,6 +41,17 @@ Hard constraints on the E2EE layer. They are requirements, not advice.
 - The server stores public keys, ciphertexts and wrapped keys only. Never send
   a password, a private key, a content key or plaintext to the server.
 
+## Authentication nonce
+
+- The challenge-response nonce is random, single-use and short-lived. A nonce
+  is consumed on use and never accepted twice.
+
+## Offline dictionary risk
+
+- A sealed block stored on the server can be attacked by an offline dictionary
+  on the password path. This is a known limit of the POC; OPAQUE is the
+  hardening, not implemented yet.
+
 ## Key hygiene
 
 - A content key or collection key is random and generated with a CSPRNG
